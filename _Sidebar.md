@@ -1,1 +1,1 @@
-- Test
+**[Homepage](https://github.com/tcookiem/yeeter-mod/wiki)**
