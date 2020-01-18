@@ -1,4 +1,3 @@
-# Thorium Yeeter
 ![Thorium Yeeter](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/thorium-yeeter.png)  
 
 The thorium yeeter is an early-game crafting block. The block is used to create thorium from copper.
