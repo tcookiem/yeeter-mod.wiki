@@ -1,6 +1,6 @@
 ![Plastanium Yeeter](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/plastanium-yeeter.png)  
 
-The plastanium yeeter is an early-game crafting block. The block is used to create plastanium from lead.
+The plastanium yeeter is an early-game crafting [block](https://github.com/tcookiem/yeeter-mod/wiki/Blocks). The block is used to create plastanium from lead.
 - **Type:** Crafting
 - **Description:** Yeets lead to synthesize plastanium.
 - **Size:** 3x3
