@@ -1,6 +1,6 @@
 ![Surge Yeeter](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/surge-yeeter.png)  
 
-The surge yeeter is a mid-game crafting block. The block is used to create surge alloy from titanium.
+The surge yeeter is a mid-game crafting [block](https://github.com/tcookiem/yeeter-mod/wiki/Blocks). The block is used to create surge alloy from titanium.
 - **Type:** Crafting
 - **Description:** Yeets titanium to synthesize surge alloy.
 - **Size:** 3x3
