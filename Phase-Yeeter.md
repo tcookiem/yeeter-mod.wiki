@@ -1,4 +1,4 @@
-![Phase Yeeter](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/phase-yeeter.png)  
+![Phase Yeeter](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/blocks/production/phase-yeeter.png)  
 
 The phase yeeter is an early-game crafting [block](https://github.com/tcookiem/yeeter-mod/wiki/Blocks). The block is used to create phase fabric from coal.
 - **Type:** Crafting
