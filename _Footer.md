@@ -6,3 +6,4 @@
 - **[Phase Yeeter](https://github.com/tcookiem/yeeter-mod/wiki/Phase-Yeeter)**
 - **[Blast Yeeter](https://github.com/tcookiem/yeeter-mod/wiki/Blast-Yeeter)**
 - **[Surge Yeeter](https://github.com/tcookiem/yeeter-mod/wiki/Surge-Yeeter)**
+- **[Pee](https://github.com/tcookiem/yeeter-mod/wiki/Pee)**
