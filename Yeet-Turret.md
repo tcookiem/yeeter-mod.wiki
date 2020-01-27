@@ -1,6 +1,6 @@
 ![Yeet Turret](https://github.com/tcookiem/yeeter-mod/blob/master/sprites/blocks/turrets/yeet-turret.png)  
 
-The Yeet Turret is an early-game offensive [block](https://github.com/tcookiem/yeeter-mod/wiki/Blocks). The turret sprays bullets inaccurately at high speed. It does not consume much ammo, but this is compensated for by the fast firing speed. It is useful for dealing with large clumps of enemies where the bullets will almost always hit their target. Can take silicon as ammo to shoot homing bullets.
+The Yeet Turret is an early-game offensive [block](https://github.com/tcookiem/yeeter-mod/wiki/Blocks). The turret sprays bullets inaccurately at high speed. It does not consume much ammo, but this is compensated for by the fast firing speed. It is useful for dealing with large clumps of enemies where the bullets will almost always hit their target. Optionally takes silicon as ammo to shoot homing bullets, greatly increasing potential accuracy.
 - **Type:** Turret
 - **Description:** Yeets many small but destructive bullets at the enemy.
 - **Size:** 2x2
