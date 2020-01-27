@@ -10,7 +10,7 @@ The Yeet Turret is an early-game offensive [block](https://github.com/tcookiem/y
 - **Inaccuracy:** 45 degrees
 - **Shots:** 2
 - **Shots/second:** 20
-- **Targeting:** Ground and air
+- **Targets:** Ground and air
 - **Ammo:**
     - **Copper:**  
     **Damage**: 9  
